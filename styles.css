@@ -1,0 +1,38 @@
+body {
+  background-color: darkblue;
+  color: white;
+  font-family: Verdana;
+}
+
+#titulo-principal {
+  color: red;
+  text-align: center;
+  font-size: 70px;
+}
+
+.subtitulo {
+  color: crimson;
+  font-size: 30px;
+}
+
+.texto {
+  font-size: 20px;
+}
+
+ul {
+  background-color: #222;
+  padding: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+a {
+  color: cyan;
+  font-size: 20px;
+}
+
+img {
+  border: 5px solid yellow;
+}
